@@ -1,0 +1,17 @@
+/data/
+
+/logs/
+/models/
+/demo_sessions/
+/*.pyc
+__pycache__/
+*.swp
+*.swp~
+.env
+
+/venv/
+
+/chromadb/
+/chroma_db_local/
+/.vscode/
+/rl_data/
